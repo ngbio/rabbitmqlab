@@ -1,0 +1,13 @@
+package vn.edu.ou.rabbitmqlab;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class RabbitmqlabApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
